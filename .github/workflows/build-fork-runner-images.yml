@@ -218,3 +218,5 @@ jobs:
           path: ${{ runner.temp }}/${{ matrix.image_id }}.json
           if-no-files-found: error
           retention-days: 14
+
+# Rebuilds are sourced from the current trusted fork main, not this workflow branch.
