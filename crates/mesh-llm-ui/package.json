@@ -99,17 +99,20 @@
   },
   "overrides": {
     "adm-zip": "0.6.1",
-    "brace-expansion": "5.0.9",
-    "dompurify": "3.4.14",
+    "brace-expansion": "5.0.12",
+    "dompurify": "3.4.17",
     "js-yaml": "4.3.2",
-    "protobufjs": "7.6.5",
+    "protobufjs": "7.6.6",
     "sharp": "0.35.4",
     "undici": "8.10.2"
   },
   "pnpm": {
     "overrides": {
       "adm-zip": "0.6.1",
+      "brace-expansion": "5.0.12",
+      "dompurify": "3.4.17",
       "js-yaml": "4.3.2",
+      "protobufjs": "7.6.6",
       "sharp": "0.35.4",
       "undici": "8.10.2"
     }
