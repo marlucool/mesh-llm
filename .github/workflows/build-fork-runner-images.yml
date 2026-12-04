@@ -220,3 +220,4 @@ jobs:
           retention-days: 14
 
 # Rebuilds are sourced from the current trusted fork main, not this workflow branch.
+# Dedicated bootstrap run requested 2026-12-04; source is checked out from current main.
