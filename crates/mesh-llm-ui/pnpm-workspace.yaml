@@ -1,7 +1,12 @@
+# Security dependency refresh: keep workspace pins aligned with package.json and both lockfiles.
 overrides:
-  adm-zip: 0.6.0
-  sharp: 0.35.0
-
+  adm-zip: 0.6.1
+  brace-expansion: 5.0.12
+  dompurify: 3.5.0
+  js-yaml: 4.3.2
+  protobufjs: 7.6.6
+  sharp: 0.35.5
+  undici: 8.10.2
 packages:
   - '.'
 
