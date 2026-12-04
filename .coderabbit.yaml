@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-AU
+enable_free_tier: true
+
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "**"
+      instructions: |
+        Review only issues introduced by the pull request. Prioritise correctness,
+        security, compatibility, resource safety, and missing tests over style.
+        This repository is the marlucool fork. Keep fork-specific behavior intact
+        and do not propose making changes directly to the upstream repository.
+        Mesh LLM is heterogeneous multi-node inference: GPUs and their VRAM are not
+        assumed to form one physically unified memory pool. Distinguish local model
+        loading, peer routing, and explicit stage-split execution.
+        Treat networking, identity, peer authorization, and encrypted transport
+        as security-sensitive. Do not weaken authentication or transport protections
+        to make tests pass.
+    - path: "crates/**"
+      instructions: |
+        Check Rust ownership, Send/Sync safety, async cancellation, lock ordering,
+        deadlock risks, bounded retries/timeouts, resource cleanup, and error
+        propagation. Check backend selection against actual device capability and
+        available memory; avoid silent behavior changes on fallback.
+    - path: "sdk/**"
+      instructions: |
+        Preserve public API and wire compatibility. Check OpenAI-compatible request
+        and response shapes, serialization defaults, error semantics, and versioning.
+    - path: "website/**"
+      instructions: |
+        Check responsive behavior, accessibility, API error/loading states,
+        authentication boundaries, and consistency with the CLI/API capabilities.
+    - path: ".github/workflows/**"
+      instructions: |
+        Check least-privilege permissions, untrusted pull-request execution,
+        secret exposure, artifact provenance, pinned or trusted third-party actions,
+        and whether deployment/release jobs can run from the wrong event context.
