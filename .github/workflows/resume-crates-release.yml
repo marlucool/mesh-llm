@@ -25,7 +25,7 @@ jobs:
     if: github.repository == 'Mesh-LLM/mesh-llm' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:f499b79bc52dc7492d57397fdbec9f890c6f6bb1d8c1fcde9c1c97d45c0541a7
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
     env:
       SCCACHE_GHA_ENABLED: "false"
       SCCACHE_MULTILEVEL_CHAIN: disk
