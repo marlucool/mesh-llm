@@ -744,7 +744,7 @@ jobs:
     if: ${{ needs.metadata.outputs.skip_gpu_bundles != 'true' }}
     runs-on: ${{ needs.metadata.outputs.runner_16 }}
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:bdb1401d67d83f6ff38eaa1ba02b566afd826dfd5722cf9a461b252121e94e52
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -803,7 +803,7 @@ jobs:
     if: ${{ needs.metadata.outputs.skip_gpu_bundles != 'true' }}
     runs-on: ${{ needs.metadata.outputs.runner_16 }}
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:cb38b8455c11c26f6bfea6dba8096b622758a56f9c061aff4f33445c8c903d8a
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -1045,7 +1045,7 @@ jobs:
           - cuda_version: '12.9.2'
           - cuda_version: '13.1.2'
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:545713677420e3e4661d3a79586c38abb7eb906b4a3df26642ac86f90d5b7631
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -1127,7 +1127,7 @@ jobs:
           - cuda_version: '13.1.2'
             cuda_major: '13'
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:545713677420e3e4661d3a79586c38abb7eb906b4a3df26642ac86f90d5b7631
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -1202,7 +1202,7 @@ jobs:
     if: ${{ needs.metadata.outputs.skip_gpu_bundles != 'true' }}
     runs-on: ${{ needs.metadata.outputs.runner_4 }}
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:545713677420e3e4661d3a79586c38abb7eb906b4a3df26642ac86f90d5b7631
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -1273,7 +1273,7 @@ jobs:
     if: ${{ needs.metadata.outputs.skip_gpu_bundles != 'true' }}
     runs-on: ${{ needs.metadata.outputs.runner_4 }}
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:545713677420e3e4661d3a79586c38abb7eb906b4a3df26642ac86f90d5b7631
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -1994,7 +1994,7 @@ jobs:
     if: ${{ needs.metadata.outputs.prerelease != 'true' && needs.metadata.outputs.canary != 'true' }}
     runs-on: ubuntu-24.04
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:545713677420e3e4661d3a79586c38abb7eb906b4a3df26642ac86f90d5b7631
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
     env:
       SCCACHE_GHA_ENABLED: "false"
       SCCACHE_MULTILEVEL_CHAIN: disk
@@ -2026,7 +2026,7 @@ jobs:
     if: ${{ needs.metadata.outputs.prerelease != 'true' && needs.metadata.outputs.canary != 'true' }}
     runs-on: ubuntu-24.04
     container:
-      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:545713677420e3e4661d3a79586c38abb7eb906b4a3df26642ac86f90d5b7631
+      image: ghcr.io/mesh-llm/mesh-llm-cuda-runner@sha256:c55edafc2cda1dd11e417a9a4150c0927e49e701cefea3079669998c7625f1e2
     env:
       SCCACHE_GHA_ENABLED: "false"
       SCCACHE_MULTILEVEL_CHAIN: disk
